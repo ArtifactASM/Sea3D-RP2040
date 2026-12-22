@@ -1,0 +1,19 @@
+# build outputs
+build/
+*.uf2
+*.elf
+*.bin
+*.map
+extras/host/preview
+extras/host/*.ppm
+__pycache__/
+*.pyc
+s3d_shot_*.png
+
+# your own models / converted assets that must not be published
+private/
+*.private.h
+*.obj
+*.mtl
+*.blend
+*.blend1
